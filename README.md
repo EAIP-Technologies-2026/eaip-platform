@@ -1,5 +1,17 @@
 # EAIP — Enterprise Autonomous Intelligence Platform
 
+**Build, run and govern AI agents the way enterprises need them: auditable, budgeted and safe by design.**
+
+| | |
+|---|---|
+| **What it is** | The backend of EAIP: an agent runtime, a control plane (tenants, policies, quotas, audit) and plug-in adapters for LLMs, tools and memory. |
+| **Who it's for** | Teams moving AI agents from demo to production who need reliability, observability and cost control. |
+| **Why it's different** | Every decision, prompt and tool call is traceable; budgets and policies are built in, not bolted on. |
+| **Status** | Foundation stage: repository, governance and platform core are in place; the agent runtime and adapters are being built (see [ROADMAP](ROADMAP.md)). |
+| **Frontend** | [eaip-frontend](https://github.com/EAIP-Technologies-2026/eaip-frontend): five apps and a shared design system. |
+
+---
+
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python Versions](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
 [![Code Style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
